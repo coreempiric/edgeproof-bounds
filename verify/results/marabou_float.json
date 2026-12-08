@@ -1,0 +1,938 @@
+[
+  {
+    "id": "P-STOP/stop_0.05_0.20",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.05_0.20",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.2,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "result": "proven",
+    "exit_code": "unsat",
+    "subqueries": null,
+    "time_s": 0.0298,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/stop_0.20_0.30",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.20_0.30",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.2,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.3,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "sat",
+    "subqueries": null,
+    "time_s": 0.0024,
+    "counterexample": {
+      "input": {
+        "front": 0.3,
+        "left": 0.09961252637015716,
+        "right": 0.05,
+        "speed": 0.8975891495151105
+      },
+      "solver_output": 0.020305464425403482,
+      "model_output": 0.02030546442540347
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/stop_0.30_0.38",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.30_0.38",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.3,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.38,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "sat",
+    "subqueries": null,
+    "time_s": 0.0021,
+    "counterexample": {
+      "input": {
+        "front": 0.38,
+        "left": 0.05,
+        "right": 0.05,
+        "speed": 0.12807061006973655
+      },
+      "solver_output": 0.07031745175729337,
+      "model_output": 0.07031745175729313
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/stop_0.38_0.45",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.38_0.45",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.38,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.45,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "sat",
+    "subqueries": null,
+    "time_s": 0.0022,
+    "counterexample": {
+      "input": {
+        "front": 0.45000000000000007,
+        "left": 0.05,
+        "right": 0.05,
+        "speed": 0.12787795587674086
+      },
+      "solver_output": 0.24942667344380803,
+      "model_output": 0.249426673443808
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/stop_0.45_0.50",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.45_0.50",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.45,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.499,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "sat",
+    "subqueries": null,
+    "time_s": 0.0024,
+    "counterexample": {
+      "input": {
+        "front": 0.499,
+        "left": 0.05,
+        "right": 0.05,
+        "speed": 0.042781787414984805
+      },
+      "solver_output": 0.2705035667809867,
+      "model_output": 0.27050356678098686
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.02",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.13,
+        0.98,
+        0.98,
+        0.98
+      ],
+      "hi": [
+        0.16999999999999998,
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    "result": "proven",
+    "exit_code": "unsat",
+    "subqueries": null,
+    "time_s": 0.0006,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.05",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.09999999999999999,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "hi": [
+        0.2,
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    "result": "proven",
+    "exit_code": "unsat",
+    "subqueries": null,
+    "time_s": 0.0007,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.10",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.05,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "hi": [
+        0.25,
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    "result": "proven",
+    "exit_code": "unsat",
+    "subqueries": null,
+    "time_s": 0.0007,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.02",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.23,
+        1.98,
+        0.48,
+        1.48
+      ],
+      "hi": [
+        0.27,
+        2.02,
+        0.52,
+        1.52
+      ]
+    },
+    "result": "proven",
+    "exit_code": "unsat",
+    "subqueries": null,
+    "time_s": 0.0007,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.05",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.2,
+        1.95,
+        0.45,
+        1.45
+      ],
+      "hi": [
+        0.3,
+        2.05,
+        0.55,
+        1.55
+      ]
+    },
+    "result": "proven",
+    "exit_code": "unsat",
+    "subqueries": null,
+    "time_s": 0.0008,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.10",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.15,
+        1.9,
+        0.4,
+        1.4
+      ],
+      "hi": [
+        0.35,
+        2.1,
+        0.6,
+        1.6
+      ]
+    },
+    "result": "proven",
+    "exit_code": "unsat",
+    "subqueries": null,
+    "time_s": 0.0008,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.02",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.32999999999999996,
+        0.78,
+        2.48,
+        0.48
+      ],
+      "hi": [
+        0.37,
+        0.8200000000000001,
+        2.52,
+        0.52
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "unsat+pre_search",
+    "subqueries": null,
+    "time_s": 0.0007,
+    "counterexample": {
+      "input": {
+        "front": 0.36,
+        "left": 0.81,
+        "right": 2.49,
+        "speed": 0.51
+      },
+      "model_output": 0.022182226725472876,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.05",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.3,
+        0.75,
+        2.45,
+        0.45
+      ],
+      "hi": [
+        0.39999999999999997,
+        0.8500000000000001,
+        2.55,
+        0.55
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "unsat+pre_search",
+    "subqueries": null,
+    "time_s": 0.0006,
+    "counterexample": {
+      "input": {
+        "front": 0.375,
+        "left": 0.8250000000000001,
+        "right": 2.475,
+        "speed": 0.525
+      },
+      "model_output": 0.06232360397399117,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.10",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.24999999999999997,
+        0.7000000000000001,
+        2.4,
+        0.4
+      ],
+      "hi": [
+        0.44999999999999996,
+        0.9,
+        2.6,
+        0.6
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "unsat+pre_search",
+    "subqueries": null,
+    "time_s": 0.0006,
+    "counterexample": {
+      "input": {
+        "front": 0.39999999999999997,
+        "left": 0.8500000000000001,
+        "right": 2.45,
+        "speed": 0.55
+      },
+      "model_output": 0.14185242756902958,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.02",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.39999999999999997,
+        1.48,
+        1.48,
+        1.18
+      ],
+      "hi": [
+        0.44,
+        1.52,
+        1.52,
+        1.22
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "unsat+pre_search",
+    "subqueries": null,
+    "time_s": 0.0006,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.20530833541513038,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.05",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.37,
+        1.45,
+        1.45,
+        1.15
+      ],
+      "hi": [
+        0.47,
+        1.55,
+        1.55,
+        1.25
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "unsat+pre_search",
+    "subqueries": null,
+    "time_s": 0.0006,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.20530833541513038,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.10",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.31999999999999995,
+        1.4,
+        1.4,
+        1.0999999999999999
+      ],
+      "hi": [
+        0.499,
+        1.6,
+        1.6,
+        1.3
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "unsat+pre_search",
+    "subqueries": null,
+    "time_s": 0.0006,
+    "counterexample": {
+      "input": {
+        "front": 0.4095,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.17178032435469626,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-RANGE/operating_box",
+    "property_id": "P-RANGE",
+    "region_id": "operating_box",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "range",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        5.0,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "below:unsat,above:unsat+pre_search",
+    "subqueries": {
+      "y_below_lo": "unsat",
+      "y_above_hi": "unsat"
+    },
+    "time_s": 0.0362,
+    "counterexample": {
+      "input": {
+        "front": 3.7625,
+        "left": 0.05,
+        "right": 0.05,
+        "speed": 1.5
+      },
+      "model_output": -0.14465693093270915,
+      "kind": "range",
+      "bound": null,
+      "bound_lo": 0.0,
+      "bound_hi": 2.0
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.02",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.02",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "range",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        1.98,
+        1.48,
+        1.48,
+        0.98
+      ],
+      "hi": [
+        2.02,
+        1.52,
+        1.52,
+        1.02
+      ]
+    },
+    "result": "proven",
+    "exit_code": "below:unsat,above:unsat",
+    "subqueries": {
+      "y_below_lo": "unsat",
+      "y_above_hi": "unsat"
+    },
+    "time_s": 0.0012,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.05",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.05",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "range",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        1.95,
+        1.45,
+        1.45,
+        0.95
+      ],
+      "hi": [
+        2.05,
+        1.55,
+        1.55,
+        1.05
+      ]
+    },
+    "result": "proven",
+    "exit_code": "below:unsat,above:unsat",
+    "subqueries": {
+      "y_below_lo": "unsat",
+      "y_above_hi": "unsat"
+    },
+    "time_s": 0.0011,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.10",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.10",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "range",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        1.9,
+        1.4,
+        1.4,
+        0.9
+      ],
+      "hi": [
+        2.1,
+        1.6,
+        1.6,
+        1.1
+      ]
+    },
+    "result": "proven",
+    "exit_code": "below:unsat,above:unsat",
+    "subqueries": {
+      "y_below_lo": "unsat",
+      "y_above_hi": "unsat"
+    },
+    "time_s": 0.0013,
+    "counterexample": null,
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-MONO/mono_near",
+    "property_id": "P-MONO",
+    "region_id": "mono_near",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.55,
+        0.3,
+        0.3,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        1.2,
+        2.5,
+        2.5,
+        2.0,
+        0.25
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "sat",
+    "subqueries": null,
+    "time_s": 0.0055,
+    "counterexample": {
+      "input": {
+        "front": 1.2,
+        "left": 0.3,
+        "right": 0.3,
+        "speed": 0.0,
+        "delta_front": 0.25
+      },
+      "solver_output": -0.0003158784739984988,
+      "model_output": -0.00031587847399933144
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-MONO/mono_mid",
+    "property_id": "P-MONO",
+    "region_id": "mono_mid",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        1.2,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "sat",
+    "subqueries": null,
+    "time_s": 0.0041,
+    "counterexample": {
+      "input": {
+        "front": 3.0,
+        "left": 0.4,
+        "right": 0.4,
+        "speed": -3.8472696421637355e-11,
+        "delta_front": 0.4
+      },
+      "solver_output": -0.0005054055309627486,
+      "model_output": -0.0005054055583991746
+    },
+    "error": null,
+    "timeout_s": 20
+  },
+  {
+    "id": "P-MONO/mono_far",
+    "property_id": "P-MONO",
+    "region_id": "mono_far",
+    "artifact": "float",
+    "tool": "Marabou",
+    "tool_version": "maraboupy (venv-marabou), timeout 20 s per subquery",
+    "artifact_covers": "float",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        3.0,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        4.5,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "result": "disproven",
+    "exit_code": "sat",
+    "subqueries": null,
+    "time_s": 0.004,
+    "counterexample": {
+      "input": {
+        "front": 4.5,
+        "left": 0.4,
+        "right": 0.4,
+        "speed": 0.9324429106321918,
+        "delta_front": 0.4
+      },
+      "solver_output": -0.00016982237246948584,
+      "model_output": -0.00016982237246865317
+    },
+    "error": null,
+    "timeout_s": 20
+  }
+]

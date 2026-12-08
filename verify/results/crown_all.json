@@ -1,0 +1,3672 @@
+[
+  {
+    "id": "P-STOP/stop_0.05_0.20",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.05_0.20",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.2,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -0.7165652513504028,
+    "ub": 0.14280298352241516,
+    "result": "unknown",
+    "time_s": 1.1589,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.20_0.30",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.20_0.30",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.2,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.3,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -1.2379177808761597,
+    "ub": 0.22136318683624268,
+    "result": "unknown",
+    "time_s": 0.1067,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.30_0.38",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.30_0.38",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.3,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.38,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -1.845108985900879,
+    "ub": 0.4037231206893921,
+    "result": "disproven",
+    "time_s": 0.2034,
+    "counterexample": {
+      "input": {
+        "front": 0.36,
+        "left": 3.7625,
+        "right": 1.2874999999999999,
+        "speed": 1.5
+      },
+      "model_output": 0.028886564199315817,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.38_0.45",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.38_0.45",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.38,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.45,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -2.2357120513916016,
+    "ub": 0.6363736391067505,
+    "result": "disproven",
+    "time_s": 0.1471,
+    "counterexample": {
+      "input": {
+        "front": 0.41500000000000004,
+        "left": 2.525,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.19623501731476922,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.45_0.50",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.45_0.50",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.45,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.499,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -2.416466474533081,
+    "ub": 0.8383455276489258,
+    "result": "disproven",
+    "time_s": 0.108,
+    "counterexample": {
+      "input": {
+        "front": 0.47450000000000003,
+        "left": 2.525,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.38623286748474706,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.02",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.13,
+        0.98,
+        0.98,
+        0.98
+      ],
+      "hi": [
+        0.16999999999999998,
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    "lb": 0.009407240897417068,
+    "ub": 0.01031503826379776,
+    "result": "proven",
+    "time_s": 0.0598,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.05",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.09999999999999999,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "hi": [
+        0.2,
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    "lb": 0.008726390078663826,
+    "ub": 0.010995887219905853,
+    "result": "proven",
+    "time_s": 0.063,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.10",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.05,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "hi": [
+        0.25,
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    "lb": 0.007576135918498039,
+    "ub": 0.012130635790526867,
+    "result": "proven",
+    "time_s": 0.0643,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.02",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.23,
+        1.98,
+        0.48,
+        1.48
+      ],
+      "hi": [
+        0.27,
+        2.02,
+        0.52,
+        1.52
+      ]
+    },
+    "lb": 0.01199497003108263,
+    "ub": 0.012202329002320766,
+    "result": "proven",
+    "time_s": 0.0621,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.05",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.2,
+        1.95,
+        0.45,
+        1.45
+      ],
+      "hi": [
+        0.3,
+        2.05,
+        0.55,
+        1.55
+      ]
+    },
+    "lb": 0.01183224655687809,
+    "ub": 0.012357848696410656,
+    "result": "proven",
+    "time_s": 0.0655,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.10",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.15,
+        1.9,
+        0.4,
+        1.4
+      ],
+      "hi": [
+        0.35,
+        2.1,
+        0.6,
+        1.6
+      ]
+    },
+    "lb": 0.011012336239218712,
+    "ub": 0.014957722276449203,
+    "result": "proven",
+    "time_s": 0.1745,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.02",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.32999999999999996,
+        0.78,
+        2.48,
+        0.48
+      ],
+      "hi": [
+        0.37,
+        0.8200000000000001,
+        2.52,
+        0.52
+      ]
+    },
+    "lb": 0.011448387056589127,
+    "ub": 0.04709586501121521,
+    "result": "disproven",
+    "time_s": 0.1,
+    "counterexample": {
+      "input": {
+        "front": 0.36,
+        "left": 0.81,
+        "right": 2.49,
+        "speed": 0.51
+      },
+      "model_output": 0.022182226725472876,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.05",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.3,
+        0.75,
+        2.45,
+        0.45
+      ],
+      "hi": [
+        0.39999999999999997,
+        0.8500000000000001,
+        2.55,
+        0.55
+      ]
+    },
+    "lb": 0.006724238395690918,
+    "ub": 0.14363062381744385,
+    "result": "disproven",
+    "time_s": 0.1752,
+    "counterexample": {
+      "input": {
+        "front": 0.375,
+        "left": 0.8250000000000001,
+        "right": 2.475,
+        "speed": 0.525
+      },
+      "model_output": 0.06232360397399117,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.10",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.24999999999999997,
+        0.7000000000000001,
+        2.4,
+        0.4
+      ],
+      "hi": [
+        0.44999999999999996,
+        0.9,
+        2.6,
+        0.6
+      ]
+    },
+    "lb": -0.0014037154614925385,
+    "ub": 0.3065803647041321,
+    "result": "disproven",
+    "time_s": 0.11,
+    "counterexample": {
+      "input": {
+        "front": 0.39999999999999997,
+        "left": 0.8500000000000001,
+        "right": 2.45,
+        "speed": 0.55
+      },
+      "model_output": 0.14185242756902958,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.02",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.39999999999999997,
+        1.48,
+        1.48,
+        1.18
+      ],
+      "hi": [
+        0.44,
+        1.52,
+        1.52,
+        1.22
+      ]
+    },
+    "lb": 0.14106488227844238,
+    "ub": 0.26955223083496094,
+    "result": "disproven",
+    "time_s": 0.0639,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.20530833541513038,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.05",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.37,
+        1.45,
+        1.45,
+        1.15
+      ],
+      "hi": [
+        0.47,
+        1.55,
+        1.55,
+        1.25
+      ]
+    },
+    "lb": 0.04469919204711914,
+    "ub": 0.3659179210662842,
+    "result": "disproven",
+    "time_s": 0.0635,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.20530833541513038,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.10",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.31999999999999995,
+        1.4,
+        1.4,
+        1.0999999999999999
+      ],
+      "hi": [
+        0.499,
+        1.6,
+        1.6,
+        1.3
+      ]
+    },
+    "lb": -0.116202712059021,
+    "ub": 0.5005677342414856,
+    "result": "disproven",
+    "time_s": 0.1415,
+    "counterexample": {
+      "input": {
+        "front": 0.4095,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.17178032435469626,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/operating_box",
+    "property_id": "P-RANGE",
+    "region_id": "operating_box",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "range",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        5.0,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -7.192601680755615,
+    "ub": 5.5742506980896,
+    "result": "disproven",
+    "time_s": 0.1004,
+    "counterexample": {
+      "input": {
+        "front": 3.497527203955043,
+        "left": 0.05,
+        "right": 0.05,
+        "speed": 1.0
+      },
+      "model_output": -0.14713636655103113,
+      "kind": "range",
+      "bound": null,
+      "bound_lo": 0.0,
+      "bound_hi": 2.0
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.02",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.02",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "range",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        1.98,
+        1.48,
+        1.48,
+        0.98
+      ],
+      "hi": [
+        2.02,
+        1.52,
+        1.52,
+        1.02
+      ]
+    },
+    "lb": 1.2869925498962402,
+    "ub": 1.3200187683105469,
+    "result": "proven",
+    "time_s": 0.0594,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.05",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.05",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "range",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        1.95,
+        1.45,
+        1.45,
+        0.95
+      ],
+      "hi": [
+        2.05,
+        1.55,
+        1.55,
+        1.05
+      ]
+    },
+    "lb": 1.256309986114502,
+    "ub": 1.3419978618621826,
+    "result": "proven",
+    "time_s": 0.0583,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.10",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.10",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "range",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        1.9,
+        1.4,
+        1.4,
+        0.9
+      ],
+      "hi": [
+        2.1,
+        1.6,
+        1.6,
+        1.1
+      ]
+    },
+    "lb": 1.2051723003387451,
+    "ub": 1.3786296844482422,
+    "result": "proven",
+    "time_s": 0.0571,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_near",
+    "property_id": "P-MONO",
+    "region_id": "mono_near",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.55,
+        0.3,
+        0.3,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        1.2,
+        2.5,
+        2.5,
+        2.0,
+        0.25
+      ]
+    },
+    "lb": -3.152970314025879,
+    "ub": 3.364044666290283,
+    "result": "disproven",
+    "time_s": 0.2768,
+    "counterexample": {
+      "input": {
+        "front": 0.875,
+        "left": 0.8499999999999999,
+        "right": 0.8499999999999999,
+        "speed": 0.5,
+        "delta_front": 0.05
+      },
+      "model_output": -6.317569479985519e-05,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_mid",
+    "property_id": "P-MONO",
+    "region_id": "mono_mid",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        1.2,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "lb": -2.3957648277282715,
+    "ub": 2.3937911987304688,
+    "result": "disproven",
+    "time_s": 0.2912,
+    "counterexample": {
+      "input": {
+        "front": 2.1,
+        "left": 1.7,
+        "right": 1.7,
+        "speed": 1.0,
+        "delta_front": 0.225
+      },
+      "model_output": -0.0002842906265996259,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_far",
+    "property_id": "P-MONO",
+    "region_id": "mono_far",
+    "artifact": "float",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "float",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        3.0,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        4.5,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "lb": -1.5202398300170898,
+    "ub": 1.518249273300171,
+    "result": "disproven",
+    "time_s": 0.3207,
+    "counterexample": {
+      "input": {
+        "front": 3.75,
+        "left": 1.7,
+        "right": 1.7,
+        "speed": 1.0,
+        "delta_front": 0.225
+      },
+      "model_output": -0.00028429062660007,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.05_0.20",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.05_0.20",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.2,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -0.6882433295249939,
+    "ub": 0.14529192447662354,
+    "result": "unknown",
+    "time_s": 0.107,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.20_0.30",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.20_0.30",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.2,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.3,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -1.2133746147155762,
+    "ub": 0.2250850647687912,
+    "result": "unknown",
+    "time_s": 0.1093,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.30_0.38",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.30_0.38",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.3,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.38,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -1.7678717374801636,
+    "ub": 0.40257346630096436,
+    "result": "disproven",
+    "time_s": 0.1079,
+    "counterexample": {
+      "input": {
+        "front": 0.38,
+        "left": 0.05,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.09537378735273613,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.38_0.45",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.38_0.45",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.38,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.45,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -2.2264115810394287,
+    "ub": 0.6536057591438293,
+    "result": "disproven",
+    "time_s": 0.102,
+    "counterexample": {
+      "input": {
+        "front": 0.41500000000000004,
+        "left": 2.525,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.19325460555214546,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.45_0.50",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.45_0.50",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.45,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.499,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -2.408559799194336,
+    "ub": 0.8538016080856323,
+    "result": "disproven",
+    "time_s": 0.111,
+    "counterexample": {
+      "input": {
+        "front": 0.47450000000000003,
+        "left": 2.525,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.401776433742303,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.02",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.13,
+        0.98,
+        0.98,
+        0.98
+      ],
+      "hi": [
+        0.16999999999999998,
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    "lb": 0.009667102247476578,
+    "ub": 0.010487440042197704,
+    "result": "proven",
+    "time_s": 0.058,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.05",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.09999999999999999,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "hi": [
+        0.2,
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    "lb": 0.009051850065588951,
+    "ub": 0.011102693155407906,
+    "result": "proven",
+    "time_s": 0.0593,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.10",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.05,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "hi": [
+        0.25,
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    "lb": 0.0080264275893569,
+    "ub": 0.012128116562962532,
+    "result": "proven",
+    "time_s": 0.0622,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.02",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.23,
+        1.98,
+        0.48,
+        1.48
+      ],
+      "hi": [
+        0.27,
+        2.02,
+        0.52,
+        1.52
+      ]
+    },
+    "lb": 0.00885767675936222,
+    "ub": 0.009365269914269447,
+    "result": "proven",
+    "time_s": 0.0576,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.05",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.2,
+        1.95,
+        0.45,
+        1.45
+      ],
+      "hi": [
+        0.3,
+        2.05,
+        0.55,
+        1.55
+      ]
+    },
+    "lb": 0.008377140387892723,
+    "ub": 0.009728681296110153,
+    "result": "proven",
+    "time_s": 0.0616,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.10",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.15,
+        1.9,
+        0.4,
+        1.4
+      ],
+      "hi": [
+        0.35,
+        2.1,
+        0.6,
+        1.6
+      ]
+    },
+    "lb": 0.007576244417577982,
+    "ub": 0.011810775846242905,
+    "result": "proven",
+    "time_s": 0.102,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.02",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.32999999999999996,
+        0.78,
+        2.48,
+        0.48
+      ],
+      "hi": [
+        0.37,
+        0.8200000000000001,
+        2.52,
+        0.52
+      ]
+    },
+    "lb": 0.007877737283706665,
+    "ub": 0.06138625741004944,
+    "result": "disproven",
+    "time_s": 0.1065,
+    "counterexample": {
+      "input": {
+        "front": 0.35,
+        "left": 0.8,
+        "right": 2.5,
+        "speed": 0.5
+      },
+      "model_output": 0.020293334367444182,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.05",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.3,
+        0.75,
+        2.45,
+        0.45
+      ],
+      "hi": [
+        0.39999999999999997,
+        0.8500000000000001,
+        2.55,
+        0.55
+      ]
+    },
+    "lb": -0.010799482464790344,
+    "ub": 0.15824627876281738,
+    "result": "disproven",
+    "time_s": 0.1024,
+    "counterexample": {
+      "input": {
+        "front": 0.35,
+        "left": 0.8,
+        "right": 2.5,
+        "speed": 0.5
+      },
+      "model_output": 0.020293334367444182,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.10",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.24999999999999997,
+        0.7000000000000001,
+        2.4,
+        0.4
+      ],
+      "hi": [
+        0.44999999999999996,
+        0.9,
+        2.6,
+        0.6
+      ]
+    },
+    "lb": -0.043457403779029846,
+    "ub": 0.3213377594947815,
+    "result": "disproven",
+    "time_s": 0.1271,
+    "counterexample": {
+      "input": {
+        "front": 0.35,
+        "left": 0.8,
+        "right": 2.5,
+        "speed": 0.5
+      },
+      "model_output": 0.020293334367444182,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.02",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.39999999999999997,
+        1.48,
+        1.48,
+        1.18
+      ],
+      "hi": [
+        0.44,
+        1.52,
+        1.52,
+        1.22
+      ]
+    },
+    "lb": 0.13906395435333252,
+    "ub": 0.2679673433303833,
+    "result": "disproven",
+    "time_s": 0.0607,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.2035155777544378,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.05",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.37,
+        1.45,
+        1.45,
+        1.15
+      ],
+      "hi": [
+        0.47,
+        1.55,
+        1.55,
+        1.25
+      ]
+    },
+    "lb": 0.042386531829833984,
+    "ub": 0.37352633476257324,
+    "result": "disproven",
+    "time_s": 0.1094,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.2035155777544378,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.10",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.31999999999999995,
+        1.4,
+        1.4,
+        1.0999999999999999
+      ],
+      "hi": [
+        0.499,
+        1.6,
+        1.6,
+        1.3
+      ]
+    },
+    "lb": -0.11943817138671875,
+    "ub": 0.5158618092536926,
+    "result": "disproven",
+    "time_s": 0.1091,
+    "counterexample": {
+      "input": {
+        "front": 0.4095,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.16999036485284058,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/operating_box",
+    "property_id": "P-RANGE",
+    "region_id": "operating_box",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "range",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        5.0,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -7.219268798828125,
+    "ub": 5.661129951477051,
+    "result": "unknown",
+    "time_s": 0.1112,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.02",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.02",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "range",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        1.98,
+        1.48,
+        1.48,
+        0.98
+      ],
+      "hi": [
+        2.02,
+        1.52,
+        1.52,
+        1.02
+      ]
+    },
+    "lb": 1.2911710739135742,
+    "ub": 1.3209969997406006,
+    "result": "proven",
+    "time_s": 0.063,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.05",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.05",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "range",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        1.95,
+        1.45,
+        1.45,
+        0.95
+      ],
+      "hi": [
+        2.05,
+        1.55,
+        1.55,
+        1.05
+      ]
+    },
+    "lb": 1.2600442171096802,
+    "ub": 1.343091607093811,
+    "result": "proven",
+    "time_s": 0.0636,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.10",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.10",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "range",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        1.9,
+        1.4,
+        1.4,
+        0.9
+      ],
+      "hi": [
+        2.1,
+        1.6,
+        1.6,
+        1.1
+      ]
+    },
+    "lb": 1.2081658840179443,
+    "ub": 1.3799161911010742,
+    "result": "proven",
+    "time_s": 0.0632,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_near",
+    "property_id": "P-MONO",
+    "region_id": "mono_near",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.55,
+        0.3,
+        0.3,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        1.2,
+        2.5,
+        2.5,
+        2.0,
+        0.25
+      ]
+    },
+    "lb": -3.1775012016296387,
+    "ub": 3.37785005569458,
+    "result": "disproven",
+    "time_s": 0.3678,
+    "counterexample": {
+      "input": {
+        "front": 0.8577159701854972,
+        "left": 1.844447799468851,
+        "right": 1.370661971108781,
+        "speed": 0.1699746772848716,
+        "delta_front": 0.1461588071527231
+      },
+      "model_output": -0.0011150936771456288,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_mid",
+    "property_id": "P-MONO",
+    "region_id": "mono_mid",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        1.2,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "lb": -1.9977970123291016,
+    "ub": 2.002534866333008,
+    "result": "disproven",
+    "time_s": 0.3157,
+    "counterexample": {
+      "input": {
+        "front": 1.65,
+        "left": 3.0,
+        "right": 2.3499999999999996,
+        "speed": 1.5,
+        "delta_front": 0.05
+      },
+      "model_output": -5.6795004967469254e-05,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_far",
+    "property_id": "P-MONO",
+    "region_id": "mono_far",
+    "artifact": "int8_dequant",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "int8_dequant",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        3.0,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        4.5,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "lb": -1.1723926067352295,
+    "ub": 1.171224594116211,
+    "result": "unknown",
+    "time_s": 0.3142,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.05_0.20",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.05_0.20",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.2,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -0.22838294506072998,
+    "ub": 0.05055259168148041,
+    "result": "unknown",
+    "time_s": 0.1195,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.20_0.30",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.20_0.30",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.2,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.3,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -0.742650032043457,
+    "ub": 0.06604812294244766,
+    "result": "unknown",
+    "time_s": 0.1212,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.30_0.38",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.30_0.38",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.3,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.38,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -1.3947348594665527,
+    "ub": 0.16995346546173096,
+    "result": "disproven",
+    "time_s": 0.1279,
+    "counterexample": {
+      "input": {
+        "front": 0.37105988909693866,
+        "left": 0.7441346045613111,
+        "right": 4.215248519120739,
+        "speed": 1.124076149344345
+      },
+      "model_output": 0.022333860949788824,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.38_0.45",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.38_0.45",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.38,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.45,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -2.119696617126465,
+    "ub": 0.38468825817108154,
+    "result": "disproven",
+    "time_s": 0.1185,
+    "counterexample": {
+      "input": {
+        "front": 0.41500000000000004,
+        "left": 2.525,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.1551384423746094,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.45_0.50",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.45_0.50",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.45,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.499,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -2.631098747253418,
+    "ub": 0.5945045948028564,
+    "result": "disproven",
+    "time_s": 0.1193,
+    "counterexample": {
+      "input": {
+        "front": 0.47450000000000003,
+        "left": 2.525,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.34857896940794153,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.02",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.13,
+        0.98,
+        0.98,
+        0.98
+      ],
+      "hi": [
+        0.16999999999999998,
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    "lb": 0.010622052475810051,
+    "ub": 0.010921597480773926,
+    "result": "proven",
+    "time_s": 0.0627,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.05",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.09999999999999999,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "hi": [
+        0.2,
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    "lb": 0.010397394187748432,
+    "ub": 0.011146255768835545,
+    "result": "proven",
+    "time_s": 0.0618,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.10",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.05,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "hi": [
+        0.25,
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    "lb": 0.010022963397204876,
+    "ub": 0.0115206865593791,
+    "result": "proven",
+    "time_s": 0.0711,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.02",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.23,
+        1.98,
+        0.48,
+        1.48
+      ],
+      "hi": [
+        0.27,
+        2.02,
+        0.52,
+        1.52
+      ]
+    },
+    "lb": 0.00950244814157486,
+    "ub": 0.009836427867412567,
+    "result": "proven",
+    "time_s": 0.0695,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.05",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.2,
+        1.95,
+        0.45,
+        1.45
+      ],
+      "hi": [
+        0.3,
+        2.05,
+        0.55,
+        1.55
+      ]
+    },
+    "lb": 0.009251965209841728,
+    "ub": 0.010086910799145699,
+    "result": "proven",
+    "time_s": 0.0681,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.10",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.15,
+        1.9,
+        0.4,
+        1.4
+      ],
+      "hi": [
+        0.35,
+        2.1,
+        0.6,
+        1.6
+      ]
+    },
+    "lb": 0.008834491483867168,
+    "ub": 0.010504384525120258,
+    "result": "proven",
+    "time_s": 0.0687,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.02",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.32999999999999996,
+        0.78,
+        2.48,
+        0.48
+      ],
+      "hi": [
+        0.37,
+        0.8200000000000001,
+        2.52,
+        0.52
+      ]
+    },
+    "lb": 0.012502826750278473,
+    "ub": 0.02593579888343811,
+    "result": "disproven",
+    "time_s": 0.1078,
+    "counterexample": {
+      "input": {
+        "front": 0.37,
+        "left": 0.78,
+        "right": 2.4800000000000004,
+        "speed": 0.52
+      },
+      "model_output": 0.024776865882788112,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.05",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.3,
+        0.75,
+        2.45,
+        0.45
+      ],
+      "hi": [
+        0.39999999999999997,
+        0.8500000000000001,
+        2.55,
+        0.55
+      ]
+    },
+    "lb": 0.006373848766088486,
+    "ub": 0.11873960494995117,
+    "result": "disproven",
+    "time_s": 0.1581,
+    "counterexample": {
+      "input": {
+        "front": 0.375,
+        "left": 0.775,
+        "right": 2.475,
+        "speed": 0.525
+      },
+      "model_output": 0.03543851301042257,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.10",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.24999999999999997,
+        0.7000000000000001,
+        2.4,
+        0.4
+      ],
+      "hi": [
+        0.44999999999999996,
+        0.9,
+        2.6,
+        0.6
+      ]
+    },
+    "lb": -0.003844834864139557,
+    "ub": 0.2830759286880493,
+    "result": "disproven",
+    "time_s": 0.1095,
+    "counterexample": {
+      "input": {
+        "front": 0.39999999999999997,
+        "left": 0.75,
+        "right": 2.45,
+        "speed": 0.55
+      },
+      "model_output": 0.11612857941850185,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.02",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.39999999999999997,
+        1.48,
+        1.48,
+        1.18
+      ],
+      "hi": [
+        0.44,
+        1.52,
+        1.52,
+        1.22
+      ]
+    },
+    "lb": 0.10929989814758301,
+    "ub": 0.23947858810424805,
+    "result": "disproven",
+    "time_s": 0.0654,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.17438893788410426,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.05",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.37,
+        1.45,
+        1.45,
+        1.15
+      ],
+      "hi": [
+        0.47,
+        1.55,
+        1.55,
+        1.25
+      ]
+    },
+    "lb": 0.011665821075439453,
+    "ub": 0.3371436595916748,
+    "result": "disproven",
+    "time_s": 0.113,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.17438893788410426,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.10",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.31999999999999995,
+        1.4,
+        1.4,
+        1.0999999999999999
+      ],
+      "hi": [
+        0.499,
+        1.6,
+        1.6,
+        1.3
+      ]
+    },
+    "lb": -0.15105772018432617,
+    "ub": 0.45662128925323486,
+    "result": "disproven",
+    "time_s": 0.1834,
+    "counterexample": {
+      "input": {
+        "front": 0.4095,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.14039713828872658,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/operating_box",
+    "property_id": "P-RANGE",
+    "region_id": "operating_box",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "range",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        5.0,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -7.6740217208862305,
+    "ub": 6.011957168579102,
+    "result": "unknown",
+    "time_s": 0.1102,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.02",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.02",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "range",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        1.98,
+        1.48,
+        1.48,
+        0.98
+      ],
+      "hi": [
+        2.02,
+        1.52,
+        1.52,
+        1.02
+      ]
+    },
+    "lb": 1.2842903137207031,
+    "ub": 1.3245054483413696,
+    "result": "proven",
+    "time_s": 0.0652,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.05",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.05",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "range",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        1.95,
+        1.45,
+        1.45,
+        0.95
+      ],
+      "hi": [
+        2.05,
+        1.55,
+        1.55,
+        1.05
+      ]
+    },
+    "lb": 1.2541183233261108,
+    "ub": 1.3546655178070068,
+    "result": "proven",
+    "time_s": 0.0641,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.10",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.10",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "range",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        1.9,
+        1.4,
+        1.4,
+        0.9
+      ],
+      "hi": [
+        2.1,
+        1.6,
+        1.6,
+        1.1
+      ]
+    },
+    "lb": 1.2038319110870361,
+    "ub": 1.4049322605133057,
+    "result": "proven",
+    "time_s": 0.0631,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_near",
+    "property_id": "P-MONO",
+    "region_id": "mono_near",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.55,
+        0.3,
+        0.3,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        1.2,
+        2.5,
+        2.5,
+        2.0,
+        0.25
+      ]
+    },
+    "lb": -3.667332172393799,
+    "ub": 3.4760031700134277,
+    "result": "disproven",
+    "time_s": 0.4088,
+    "counterexample": {
+      "input": {
+        "front": 0.8750000000000001,
+        "left": 0.3,
+        "right": 2.5,
+        "speed": 0.0,
+        "delta_front": 0.05
+      },
+      "model_output": -0.00022369986169146205,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_mid",
+    "property_id": "P-MONO",
+    "region_id": "mono_mid",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        1.2,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "lb": -2.6137776374816895,
+    "ub": 2.586430072784424,
+    "result": "disproven",
+    "time_s": 0.3153,
+    "counterexample": {
+      "input": {
+        "front": 2.1,
+        "left": 1.6999999999999997,
+        "right": 0.4,
+        "speed": 2.0,
+        "delta_front": 0.05
+      },
+      "model_output": -0.0009024732854496786,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_far",
+    "property_id": "P-MONO",
+    "region_id": "mono_far",
+    "artifact": "prune50",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune50",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        3.0,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        4.5,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "lb": -1.5285696983337402,
+    "ub": 1.5175771713256836,
+    "result": "unknown",
+    "time_s": 0.3594,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.05_0.20",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.05_0.20",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.2,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.011734235100448132,
+    "result": "proven",
+    "time_s": 0.0713,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.20_0.30",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.20_0.30",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.2,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.3,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.011734235100448132,
+    "result": "proven",
+    "time_s": 0.066,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.30_0.38",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.30_0.38",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.3,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.38,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -0.16631688177585602,
+    "ub": 0.24448299407958984,
+    "result": "disproven",
+    "time_s": 0.1165,
+    "counterexample": {
+      "input": {
+        "front": 0.36786880303953995,
+        "left": 0.5630888241100844,
+        "right": 3.8992483006538206,
+        "speed": 1.9149603770419326
+      },
+      "model_output": 0.021397031758808124,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.38_0.45",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.38_0.45",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.38,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.45,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -1.4929022789001465,
+    "ub": 0.7179778814315796,
+    "result": "disproven",
+    "time_s": 0.113,
+    "counterexample": {
+      "input": {
+        "front": 0.41500000000000004,
+        "left": 2.525,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.1691335141432328,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/stop_0.45_0.50",
+    "property_id": "P-STOP",
+    "region_id": "stop_0.45_0.50",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.45,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        0.499,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -2.2768430709838867,
+    "ub": 1.255711317062378,
+    "result": "disproven",
+    "time_s": 0.1043,
+    "counterexample": {
+      "input": {
+        "front": 0.47450000000000003,
+        "left": 2.525,
+        "right": 2.525,
+        "speed": 1.0
+      },
+      "model_output": 0.36495817439104883,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.02",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.13,
+        0.98,
+        0.98,
+        0.98
+      ],
+      "hi": [
+        0.16999999999999998,
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.011734235100448132,
+    "result": "proven",
+    "time_s": 0.0658,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.05",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.09999999999999999,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "hi": [
+        0.2,
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.011734235100448132,
+    "result": "proven",
+    "time_s": 0.0645,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_near_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_near_eps_0.10",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.05,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "hi": [
+        0.25,
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.011734235100448132,
+    "result": "proven",
+    "time_s": 0.0676,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.02",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.23,
+        1.98,
+        0.48,
+        1.48
+      ],
+      "hi": [
+        0.27,
+        2.02,
+        0.52,
+        1.52
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.011734235100448132,
+    "result": "proven",
+    "time_s": 0.082,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.05",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.2,
+        1.95,
+        0.45,
+        1.45
+      ],
+      "hi": [
+        0.3,
+        2.05,
+        0.55,
+        1.55
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.011734235100448132,
+    "result": "proven",
+    "time_s": 0.0657,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_mid_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_mid_eps_0.10",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.15,
+        1.9,
+        0.4,
+        1.4
+      ],
+      "hi": [
+        0.35,
+        2.1,
+        0.6,
+        1.6
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.011734235100448132,
+    "result": "proven",
+    "time_s": 0.0626,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.02",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.32999999999999996,
+        0.78,
+        2.48,
+        0.48
+      ],
+      "hi": [
+        0.37,
+        0.8200000000000001,
+        2.52,
+        0.52
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.023446880280971527,
+    "result": "disproven",
+    "time_s": 0.1622,
+    "counterexample": {
+      "input": {
+        "front": 0.36911938714119624,
+        "left": 0.7990165304542433,
+        "right": 2.4917652771260177,
+        "speed": 0.512641443135376
+      },
+      "model_output": 0.022599857446117137,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.05",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.3,
+        0.75,
+        2.45,
+        0.45
+      ],
+      "hi": [
+        0.39999999999999997,
+        0.8500000000000001,
+        2.55,
+        0.55
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.11831226944923401,
+    "result": "disproven",
+    "time_s": 0.1786,
+    "counterexample": {
+      "input": {
+        "front": 0.3949490316438864,
+        "left": 0.769696451669079,
+        "right": 2.5473364766323714,
+        "speed": 0.5017213788714633
+      },
+      "model_output": 0.10153258143134188,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_side_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_side_eps_0.10",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.24999999999999997,
+        0.7000000000000001,
+        2.4,
+        0.4
+      ],
+      "hi": [
+        0.44999999999999996,
+        0.9,
+        2.6,
+        0.6
+      ]
+    },
+    "lb": 0.011734235100448132,
+    "ub": 0.28303229808807373,
+    "result": "disproven",
+    "time_s": 0.1109,
+    "counterexample": {
+      "input": {
+        "front": 0.430271003400431,
+        "left": 0.714107074686412,
+        "right": 2.479617840826349,
+        "speed": 0.5092796750809743
+      },
+      "model_output": 0.21780764041123649,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.02",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.02",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        0.39999999999999997,
+        1.48,
+        1.48,
+        1.18
+      ],
+      "hi": [
+        0.44,
+        1.52,
+        1.52,
+        1.22
+      ]
+    },
+    "lb": 0.12034738063812256,
+    "ub": 0.25212347507476807,
+    "result": "disproven",
+    "time_s": 0.0674,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.18623550120151633,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.05",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.05",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        0.37,
+        1.45,
+        1.45,
+        1.15
+      ],
+      "hi": [
+        0.47,
+        1.55,
+        1.55,
+        1.25
+      ]
+    },
+    "lb": 0.021515369415283203,
+    "ub": 0.3509554862976074,
+    "result": "disproven",
+    "time_s": 0.1092,
+    "counterexample": {
+      "input": {
+        "front": 0.42,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.18623550120151633,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-STOP/c_edge_eps_0.10",
+    "property_id": "P-STOP",
+    "region_id": "c_edge_eps_0.10",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "le",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        0.31999999999999995,
+        1.4,
+        1.4,
+        1.0999999999999999
+      ],
+      "hi": [
+        0.499,
+        1.6,
+        1.6,
+        1.3
+      ]
+    },
+    "lb": -0.14320480823516846,
+    "ub": 0.46108514070510864,
+    "result": "disproven",
+    "time_s": 0.1093,
+    "counterexample": {
+      "input": {
+        "front": 0.4095,
+        "left": 1.5,
+        "right": 1.5,
+        "speed": 1.2
+      },
+      "model_output": 0.15167820821660763,
+      "kind": "le",
+      "bound": 0.02,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/operating_box",
+    "property_id": "P-RANGE",
+    "region_id": "operating_box",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "range",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "hi": [
+        5.0,
+        5.0,
+        5.0,
+        2.0
+      ]
+    },
+    "lb": -5.4790544509887695,
+    "ub": 2.810251235961914,
+    "result": "unknown",
+    "time_s": 0.1113,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.02",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.02",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "range",
+    "epsilon": 0.02,
+    "box": {
+      "lo": [
+        1.98,
+        1.48,
+        1.48,
+        0.98
+      ],
+      "hi": [
+        2.02,
+        1.52,
+        1.52,
+        1.02
+      ]
+    },
+    "lb": 1.2784020900726318,
+    "ub": 1.3184235095977783,
+    "result": "proven",
+    "time_s": 0.061,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.05",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.05",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "range",
+    "epsilon": 0.05,
+    "box": {
+      "lo": [
+        1.95,
+        1.45,
+        1.45,
+        0.95
+      ],
+      "hi": [
+        2.05,
+        1.55,
+        1.55,
+        1.05
+      ]
+    },
+    "lb": 1.2483861446380615,
+    "ub": 1.3484394550323486,
+    "result": "proven",
+    "time_s": 0.0624,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-RANGE/mid_eps_0.10",
+    "property_id": "P-RANGE",
+    "region_id": "mid_eps_0.10",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "range",
+    "epsilon": 0.1,
+    "box": {
+      "lo": [
+        1.9,
+        1.4,
+        1.4,
+        0.9
+      ],
+      "hi": [
+        2.1,
+        1.6,
+        1.6,
+        1.1
+      ]
+    },
+    "lb": 1.198359489440918,
+    "ub": 1.3984662294387817,
+    "result": "proven",
+    "time_s": 0.0607,
+    "counterexample": null,
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_near",
+    "property_id": "P-MONO",
+    "region_id": "mono_near",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        0.55,
+        0.3,
+        0.3,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        1.2,
+        2.5,
+        2.5,
+        2.0,
+        0.25
+      ]
+    },
+    "lb": -1.7433255910873413,
+    "ub": 2.095036029815674,
+    "result": "disproven",
+    "time_s": 0.333,
+    "counterexample": {
+      "input": {
+        "front": 0.875,
+        "left": 1.4,
+        "right": 1.4,
+        "speed": 1.0,
+        "delta_front": 0.15
+      },
+      "model_output": -0.0015610899707092507,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_mid",
+    "property_id": "P-MONO",
+    "region_id": "mono_mid",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        1.2,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "lb": -0.9018484354019165,
+    "ub": 0.9017048478126526,
+    "result": "disproven",
+    "time_s": 0.1955,
+    "counterexample": {
+      "input": {
+        "front": 2.1,
+        "left": 1.7,
+        "right": 1.7,
+        "speed": 1.0,
+        "delta_front": 0.225
+      },
+      "model_output": -7.182466892685646e-05,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  },
+  {
+    "id": "P-MONO/mono_far",
+    "property_id": "P-MONO",
+    "region_id": "mono_far",
+    "artifact": "prune80",
+    "tool": "alpha-CROWN",
+    "tool_version": "auto_LiRPA 0.8.0 (CROWN-Optimized / \u03b1-CROWN)",
+    "artifact_covers": "prune80",
+    "kind": "mono",
+    "epsilon": null,
+    "box": {
+      "lo": [
+        3.0,
+        0.4,
+        0.4,
+        0.0,
+        0.05
+      ],
+      "hi": [
+        4.5,
+        3.0,
+        3.0,
+        2.0,
+        0.4
+      ]
+    },
+    "lb": -0.9018484354019165,
+    "ub": 0.9017048478126526,
+    "result": "disproven",
+    "time_s": 0.1848,
+    "counterexample": {
+      "input": {
+        "front": 3.75,
+        "left": 1.7,
+        "right": 1.7,
+        "speed": 1.0,
+        "delta_front": 0.225
+      },
+      "model_output": -7.18246689270785e-05,
+      "kind": "mono",
+      "bound": 0.0,
+      "bound_lo": null,
+      "bound_hi": null
+    },
+    "error": null,
+    "method": "CROWN-Optimized"
+  }
+]

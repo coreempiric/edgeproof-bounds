@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edgeproof Bounds · CoreEmpiric</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="mark">EP</span>
+      <div>
+        <div class="title-row">
+          <div class="title">Edgeproof Bounds</div>
+          <span class="ce-label">CoreEmpiric</span>
+        </div>
+        <div class="sub">Small models. Proven limits.</div>
+      </div>
+    </div>
+    <div class="hw">
+      <span>NUCLEO-H723ZG</span>
+      <span class="dot">·</span>
+      <span>Zephyr RTOS 4.5</span>
+      <span class="dot">·</span>
+      <span>TFLite Micro</span>
+    </div>
+    <div class="controls">
+      <label>Scenario
+        <select id="scenario"></select>
+      </label>
+      <label>Artifact
+        <select id="artifact"></select>
+      </label>
+      <span id="source-badge" class="badge sim">PC simulator</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="live">
+      <article class="panel scene">
+        <header>
+          <h2>Range scene</h2>
+          <p id="scene-blurb" class="muted"></p>
+        </header>
+        <canvas id="scene" width="720" height="360" aria-label="Top-down range view"></canvas>
+      </article>
+
+      <article class="panel meters">
+        <header>
+          <h2>Command</h2>
+          <p class="muted">Model proposes · gate decides</p>
+        </header>
+        <div class="pair">
+          <div class="meter">
+            <div class="k">Model proposal</div>
+            <div class="v" id="proposal">—</div>
+            <div class="u">m/s</div>
+          </div>
+          <div class="meter gate">
+            <div class="k">Gate output</div>
+            <div class="v" id="gated">—</div>
+            <div class="u">m/s</div>
+          </div>
+        </div>
+        <div class="gate-status" id="gate-status">
+          <div class="status-row">
+            <span class="status-pill accepted" id="status-pill">—</span>
+            <span class="status-reason" id="reason">—</span>
+          </div>
+          <div class="caps">
+            <div><span>Clearance cap</span><strong id="cap-c">—</strong></div>
+            <div><span>Side cap</span><strong id="cap-s">—</strong></div>
+          </div>
+        </div>
+        <div id="caught" class="caught hidden">Gate caught a stop-region proposal</div>
+        <dl class="sensors">
+          <div><dt>Front</dt><dd id="s-front">—</dd></div>
+          <div><dt>Left</dt><dd id="s-left">—</dd></div>
+          <div><dt>Right</dt><dd id="s-right">—</dd></div>
+          <div><dt>Speed</dt><dd id="s-speed">—</dd></div>
+        </dl>
+        <div class="legend" aria-label="Chart and scene legend">
+          <div><i class="swatch front"></i> Front range</div>
+          <div><i class="swatch left"></i> Left range</div>
+          <div><i class="swatch right"></i> Right range</div>
+          <div><i class="swatch stop"></i> Stop 0.50 m</div>
+          <div><i class="swatch proposal"></i> Model proposal</div>
+          <div><i class="swatch gate"></i> Gate output</div>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel chart-wrap">
+      <header>
+        <h2>Trace</h2>
+        <p class="muted">Front range (left axis) against the stop threshold · proposal vs gate (right axis)</p>
+      </header>
+      <canvas id="chart" width="1400" height="260" aria-label="Time series"></canvas>
+    </section>
+
+    <section class="panel replay-wrap" id="replay-panel">
+      <header>
+        <h2>Counterexample replay</h2>
+        <p class="muted">A point the model-only property does not hold. The gate still checks the proposal. On-target replay is pending a board run.</p>
+      </header>
+      <div class="replay-bar">
+        <select id="cex-list"></select>
+        <button type="button" id="btn-replay">Replay on simulator</button>
+        <span id="replay-status" class="muted"></span>
+        <span class="badge pending">Board run pending</span>
+      </div>
+    </section>
+
+    <section class="panel table-wrap">
+      <header>
+        <h2>Verification results</h2>
+        <p class="muted">Each proof covers a named artifact, a stated property, and a stated input region. Not a whole-system guarantee.</p>
+      </header>
+      <div class="filters">
+        <div class="chips" id="filt-prop"></div>
+        <div class="chips" id="filt-art"></div>
+        <div class="chips" id="filt-tool"></div>
+        <div class="chips" id="filt-res"></div>
+      </div>
+      <div class="counts" id="counts"></div>
+      <div class="table-scroll">
+        <table id="vtable">
+          <thead>
+            <tr>
+              <th>Property</th>
+              <th>Region</th>
+              <th>ε</th>
+              <th>Artifact</th>
+              <th>Tool</th>
+              <th>Result</th>
+              <th>Time</th>
+              <th>Bound / note</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="footnote" id="covers-note"></p>
+    </section>
+  </main>
+
+  <footer>
+    <span>View only. Safety layer is the deterministic gate, not the proof.</span>
+    <span id="foot-hw">Edgeproof Bounds · NUCLEO-H723ZG · Zephyr RTOS 4.5</span>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

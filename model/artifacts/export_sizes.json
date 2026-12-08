@@ -1,0 +1,23 @@
+{
+  "float": {
+    "onnx_bytes": 2284,
+    "mono_onnx_bytes": 5159,
+    "tflite_float_bytes": 3440
+  },
+  "int8_dequant": {
+    "onnx_bytes": 2284,
+    "mono_onnx_bytes": 5159,
+    "tflite_float_bytes": 3440
+  },
+  "prune50": {
+    "onnx_bytes": 2284,
+    "mono_onnx_bytes": 5159,
+    "tflite_float_bytes": 3440
+  },
+  "prune80": {
+    "onnx_bytes": 2284,
+    "mono_onnx_bytes": 5159,
+    "tflite_float_bytes": 3440
+  },
+  "float_int8_tflite_bytes": 3504
+}

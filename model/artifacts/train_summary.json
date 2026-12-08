@@ -1,0 +1,6 @@
+{
+  "float_val_rmse": 0.05152071639895439,
+  "float_pstop_sample_violation_rate": 0.33725,
+  "int8_dequant_pstop_sample_violation_rate": 0.332125,
+  "notes": "int8_dequant is a float graph with int8 weights dequantized; it is not the TFLite Micro integer kernel."
+}

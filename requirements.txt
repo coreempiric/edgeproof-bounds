@@ -1,0 +1,14 @@
+# Python dependencies for training, verification, the PC simulator, and tests.
+# Create a venv and install what you need, for example:
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install numpy pytest torch auto_LiRPA tensorflow onnx onnxruntime
+# Marabou (maraboupy) is often installed in a separate environment.
+# Optional overrides: EDGEPROOF_PY_ML, EDGEPROOF_PY_MARABOU.
+numpy
+pytest
+# torch
+# auto_LiRPA
+# tensorflow
+# onnx
+# onnxruntime
+# maraboupy
