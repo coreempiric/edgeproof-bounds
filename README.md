@@ -6,15 +6,11 @@ Small models. Proven limits.
 **OS:** Zephyr RTOS 4.5  
 **Runtime:** TensorFlow Lite Micro (int8 on the board), plus a PC simulator with the same UI.
 
-## Demo (PC simulator)
+## Board demo
 
-<video controls width="100%" poster="docs/media/dashboard.png">
-  <source src="docs/media/demo.mp4" type="video/mp4">
-</video>
+[![Edgeproof Bounds board demo](docs/media/board-demo.gif)](docs/media/board-demo.mp4)
 
-*PC simulator — not a board recording.* [GIF version](docs/media/demo.gif)
-
-![PC simulator demo](docs/media/demo.gif)
+Recorded on the NUCLEO-H723ZG. Click the preview for the full video ([board-demo.mp4](docs/media/board-demo.mp4)).
 
 The clip shows a range scenario playing, the model proposal versus the gate, the verification table, and a counterexample replay where the gate catches a stop-region proposal.
 
